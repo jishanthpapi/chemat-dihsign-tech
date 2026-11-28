@@ -1,4 +1,4 @@
-# CHEMa’t
+# CHEMat
 
 Flutter/Dart client and FastAPI/Python authoritative server, retaining SQLite and standard Material widgets. Current verified status and remaining native release gates are in [IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md); reproduction and continuation instructions are in [PROJECT_HANDOFF.md](docs/PROJECT_HANDOFF.md). No custom artwork or interface redesign is included.
 
