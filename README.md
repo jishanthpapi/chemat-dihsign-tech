@@ -1,4 +1,4 @@
-# CHEMa’t
+# CHEMystery
 
 Initial engine milestone, not yet a playable multiplayer app. Start with [requirements](docs/REQUIREMENTS.md), [mapping](docs/RULEBOOK_MAPPING.md) and [open decisions](docs/OPEN_DECISIONS.md).
 
